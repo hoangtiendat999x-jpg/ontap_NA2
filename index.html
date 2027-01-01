@@ -216,7 +216,7 @@
     <!-- 1. HEADER CHÍNH -->
     <header class="bg-[#c2410c] text-white p-5 lg:px-8 flex flex-wrap gap-3 items-center justify-between shadow-md shrink-0">
         <div>
-            <h1 id="header-title" class="text-[22px] sm:text-[26px] font-bold uppercase tracking-wide">LUYỆN TẬP TOEIC PART 5 · NOUN &amp; ADJECTIVE (B1)</h1>
+            <h1 id="header-title" class="text-[22px] sm:text-[26px] font-bold uppercase tracking-wide">LUYỆN TẬP TOEIC PART 5 · NOUN &amp; ADJECTIVE (B2)</h1>
             <p id="header-subtitle" class="text-orange-100/90 text-[12px] sm:text-[13px] tracking-[0.2em] uppercase mt-1 font-medium">CHUYÊN ĐỀ DANH TỪ &amp; TÍNH TỪ · TỪ LOẠI &amp; TỪ VỰNG TOEIC</p>
         </div>
         <div class="flex flex-wrap items-center gap-2.5">
@@ -350,39 +350,39 @@
             }, 4500);
         }
 
-        // --- DỮ LIỆU 3 BỘ ĐỀ TOEIC PART 5 - NOUN & ADJECTIVE (B1) (30 CÂU: TỪ CÂU 101 ĐẾN 130) ---
+        // --- DỮ LIỆU 3 BỘ ĐỀ TOEIC PART 5 - NOUN & ADJECTIVE (B2) (30 CÂU: TỪ CÂU 101 ĐẾN 130) ---
         const EXAM_SETS = [
             {
                 id: 'part5_set_1',
                 label: 'Bộ đề 1 (101–110)',
-                subtitle: 'Câu 101 – 110 · Chuyên đề Danh từ & Tính từ (B1)',
+                subtitle: 'Câu 101 – 110 · Chuyên đề Danh từ & Tính từ (B2)',
                 questions: [
                     {
                         id: 'q101',
                         num: 101,
-                        text: "Please turn down the ------- of the audiobook; others in the room are working.",
-                        translation: "Vui lòng giảm âm lượng của sách nói xuống; những người khác trong phòng đang làm việc.",
+                        text: "Ms. Telguld submitted the ------- surveys before the monthly board meeting.",
+                        translation: "Cô Telguld đã nộp các bản khảo sát đã hoàn thành trước cuộc họp hội đồng quản trị hàng tháng.",
                         options: {
-                            A: "price",
-                            B: "cost",
-                            C: "volume",
-                            D: "number"
+                            A: "completely",
+                            B: "completed",
+                            C: "completing",
+                            D: "completes"
                         },
                         optionTranslations: {
-                            A: "giá cả",
-                            B: "chi phí",
-                            C: "âm lượng",
-                            D: "con số, số lượng"
+                            A: "một cách hoàn toàn (trạng từ)",
+                            B: "đã hoàn thành (quá khứ phân từ / tính từ bị động)",
+                            C: "đang hoàn thành (V-ing / phân từ chủ động)",
+                            D: "hoàn thành (động từ chia ngôi thứ 3 số ít)"
                         },
-                        answer: "C",
+                        answer: "B",
                         explanation: {
-                            ruleHtml: "Xét ngữ cảnh <em>turn down the ------- of the audiobook; others in the room are working</em> (giảm ... của sách nói vì mọi người đang làm việc) → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">turn down the volume (giảm âm lượng)</span>.",
-                            evidenceEn: "Please turn down the <strong>volume</strong> of the audiobook; others in the room are working.",
-                            evidenceVi: "Vui lòng giảm âm lượng của sách nói xuống; những người khác trong phòng đang làm việc.",
+                            ruleHtml: "Giữa mạo từ <em>the</em> và danh từ <em>surveys</em> (các bản khảo sát) cần <strong>Tính từ</strong> bổ nghĩa. Do khảo sát mang nghĩa bị động (\"đã được điền/hoàn thành\") → chọn quá khứ phân từ: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">the completed surveys (các bản khảo sát đã hoàn thành)</span>.",
+                            evidenceEn: "Ms. Telguld submitted the <strong>completed</strong> surveys before the monthly board meeting.",
+                            evidenceVi: "Cô Telguld đã nộp các bản khảo sát đã hoàn thành trước cuộc họp hội đồng quản trị hàng tháng.",
                             wrongReasons: [
-                                "<strong>A. price:</strong> \"giá bán\", không đi với cụm động từ <em>turn down</em> trong ngữ cảnh làm ồn.",
-                                "<strong>B. cost:</strong> \"chi phí\", sai nghĩa với <em>audiobook</em> và việc người khác đang làm việc.",
-                                "<strong>D. number:</strong> \"số lượng/con số\", không hợp nghĩa."
+                                "<strong>A. completely:</strong> trạng từ, không dùng để bổ nghĩa trực tiếp cho danh từ <em>surveys</em>.",
+                                "<strong>C. completing:</strong> phân từ hiện tại mang nghĩa chủ động, sai bản chất với <em>surveys</em>.",
+                                "<strong>D. completes:</strong> động từ chia số ít, sai từ loại giữa <em>the</em> và <em>surveys</em>."
                             ]
                         }
                     },
@@ -447,58 +447,58 @@
                     {
                         id: 'q104',
                         num: 104,
-                        text: "The firm's problems are mainly -------, as it has no money to pay its suppliers.",
-                        translation: "Các vấn đề của công ty chủ yếu là về tài chính, vì công ty không có tiền để thanh toán cho các nhà cung cấp.",
+                        text: "According to financial analysts, ------- in medical technology companies are expected to increase in value.",
+                        translation: "Theo các nhà phân tích tài chính, các khoản đầu tư vào các công ty công nghệ y tế dự kiến sẽ tăng giá trị.",
                         options: {
-                            A: "finance",
-                            B: "financial",
-                            C: "finances",
-                            D: "financially"
+                            A: "invest",
+                            B: "investing",
+                            C: "invested",
+                            D: "investments"
                         },
                         optionTranslations: {
-                            A: "tài chính / cấp vốn (danh từ / động từ)",
-                            B: "thuộc về tài chính (tính từ)",
-                            C: "nguồn tài chính (danh từ số nhiều)",
-                            D: "về mặt tài chính (trạng từ)"
+                            A: "đầu tư (động từ nguyên thể)",
+                            B: "việc đầu tư (danh động từ / V-ing)",
+                            C: "đã đầu tư (động từ quá khứ / phân từ)",
+                            D: "các khoản đầu tư (danh từ số nhiều)"
                         },
-                        answer: "B",
+                        answer: "D",
                         explanation: {
-                            ruleHtml: "Sau động từ to be <em>are</em> và trạng từ <em>mainly</em> (chủ yếu) cần <strong>Tính từ</strong> làm bổ ngữ cho chủ ngữ <em>problems</em> → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">are mainly financial (chủ yếu là về tài chính)</span>.",
-                            evidenceEn: "The firm's problems are mainly <strong>financial</strong>, as it has no money to pay its suppliers.",
-                            evidenceVi: "Các vấn đề của công ty chủ yếu là về tài chính, vì công ty không có tiền để thanh toán cho các nhà cung cấp.",
+                            ruleHtml: "Vị trí chủ ngữ chính của mệnh đề đi với động từ chia số nhiều <em>are expected</em> → cần <strong>Danh từ đếm được số nhiều</strong>: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">investments in medical technology companies (các khoản đầu tư vào các công ty công nghệ y tế)</span>.",
+                            evidenceEn: "According to financial analysts, <strong>investments</strong> in medical technology companies are expected to increase in value.",
+                            evidenceVi: "Theo các nhà phân tích tài chính, các khoản đầu tư vào các công ty công nghệ y tế dự kiến sẽ tăng giá trị.",
                             wrongReasons: [
-                                "<strong>A. finance:</strong> danh từ/động từ, không dùng làm tính từ bổ ngữ sau <em>are mainly</em>.",
-                                "<strong>C. finances:</strong> danh từ số nhiều, sai từ loại.",
-                                "<strong>D. financially:</strong> trạng từ, không thể đứng một mình làm bổ ngữ sau <em>are mainly</em>."
+                                "<strong>A. invest:</strong> động từ nguyên thể, không làm chủ ngữ được.",
+                                "<strong>B. investing:</strong> danh động từ (V-ing) làm chủ ngữ luôn đi với động từ chia số ít (<em>is expected</em>), sai với <em>are expected</em>.",
+                                "<strong>C. invested:</strong> động từ quá khứ/phân từ, sai từ loại."
                             ]
                         }
                     },
                     {
                         id: 'q105',
                         num: 105,
-                        text: "For photos of the hotel's rooms, please ask at the front desk for a -------.",
-                        translation: "Để xem ảnh các phòng của khách sạn, vui lòng hỏi xin một cuốn tờ gấp giới thiệu tại quầy lễ tân.",
+                        text: "At Yarzen Technology, clients' records are ------- and can only be accessed by a small group of fund managers.",
+                        translation: "Tại Yarzen Technology, hồ sơ của khách hàng được bảo mật và chỉ một nhóm nhỏ các nhà quản lý quỹ mới có thể truy cập.",
                         options: {
-                            A: "price list",
-                            B: "brochure",
-                            C: "invoice",
-                            D: "memo"
+                            A: "confide",
+                            B: "confidential",
+                            C: "confidentially",
+                            D: "confidentiality"
                         },
                         optionTranslations: {
-                            A: "bảng giá",
-                            B: "tờ gấp giới thiệu, sách quảng cáo mỏng",
-                            C: "hóa đơn",
-                            D: "bản ghi nhớ nội bộ"
+                            A: "tâm sự, tin cậy giao phó (động từ)",
+                            B: "bảo mật, kín (tính từ)",
+                            C: "một cách bảo mật (trạng từ)",
+                            D: "tính bảo mật, sự bí mật (danh từ)"
                         },
                         answer: "B",
                         explanation: {
-                            ruleHtml: "Xét ngữ cảnh <em>For photos of the hotel's rooms, please ask at the front desk for a -------</em> (ấn phẩm quảng bá có hình ảnh phòng khách sạn tại quầy lễ tân) → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">brochure (tờ gấp giới thiệu)</span>.",
-                            evidenceEn: "For photos of the hotel's rooms, please ask at the front desk for a <strong>brochure</strong>.",
-                            evidenceVi: "Để xem ảnh các phòng của khách sạn, vui lòng hỏi xin một cuốn tờ gấp giới thiệu tại quầy lễ tân.",
+                            ruleHtml: "Sau động từ to be <em>are</em> cần <strong>Tính từ</strong> làm bổ ngữ mô tả tính chất của chủ ngữ <em>clients' records</em> → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">are confidential (mang tính bảo mật)</span>.",
+                            evidenceEn: "At Yarzen Technology, clients' records are <strong>confidential</strong> and can only be accessed by a small group of fund managers.",
+                            evidenceVi: "Tại Yarzen Technology, hồ sơ của khách hàng được bảo mật và chỉ một nhóm nhỏ các nhà quản lý quỹ mới có thể truy cập.",
                             wrongReasons: [
-                                "<strong>A. price list:</strong> \"bảng giá\", chỉ liệt kê giá dịch vụ chứ không phải nơi xem ảnh phòng.",
-                                "<strong>C. invoice:</strong> \"hóa đơn thanh toán\", sai nghĩa.",
-                                "<strong>D. memo:</strong> \"thông báo nội bộ\", không dùng để giới thiệu hình ảnh cho khách."
+                                "<strong>A. confide:</strong> động từ nguyên thể, sai ngữ pháp sau <em>are</em>.",
+                                "<strong>C. confidentially:</strong> trạng từ, không làm bổ ngữ cho danh từ <em>records</em> sau <em>are</em>.",
+                                "<strong>D. confidentiality:</strong> danh từ (tính bảo mật), sai nghĩa nếu dùng sau <em>records are</em>."
                             ]
                         }
                     },
@@ -534,29 +534,29 @@
                     {
                         id: 'q107',
                         num: 107,
-                        text: "The sales ------- for January and February are not in the report.",
-                        translation: "Các số liệu bán hàng của tháng Một và tháng Hai không có trong báo cáo.",
+                        text: "The management team required little ------- before deciding to promote Ms. Yang.",
+                        translation: "Đội ngũ quản lý chỉ cần rất ít thời gian cân nhắc trước khi quyết định thăng chức cho cô Yang.",
                         options: {
-                            A: "figures",
-                            B: "figure",
-                            C: "figured",
-                            D: "figuring"
+                            A: "deliberation",
+                            B: "deliberate",
+                            C: "deliberated",
+                            D: "deliberately"
                         },
                         optionTranslations: {
-                            A: "các số liệu, con số (danh từ số nhiều)",
-                            B: "số liệu / hình dung (danh từ số ít / động từ)",
-                            C: "đã tính toán (động từ quá khứ / phân từ)",
-                            D: "đang tính toán (V-ing)"
+                            A: "sự cân nhắc, bàn bạc kỹ lưỡng (danh từ không đếm được)",
+                            B: "cân nhắc / cố ý (động từ / tính từ)",
+                            C: "đã cân nhắc (động từ quá khứ / phân từ)",
+                            D: "một cách cố ý, thận trọng (trạng từ)"
                         },
                         answer: "A",
                         explanation: {
-                            ruleHtml: "Chủ ngữ của câu đi với động từ chia số nhiều <em>are not</em> → cần <strong>Danh từ số nhiều</strong> tạo thành cụm cố định: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">The sales figures (các số liệu doanh số)</span>.",
-                            evidenceEn: "The sales <strong>figures</strong> for January and February are not in the report.",
-                            evidenceVi: "Các số liệu bán hàng của tháng Một và tháng Hai không có trong báo cáo.",
+                            ruleHtml: "Sau động từ <em>required</em> và lượng từ <em>little</em> (rất ít, dùng với danh từ không đếm được) cần <strong>Danh từ không đếm được</strong> làm tân ngữ → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">required little deliberation (cần ít sự cân nhắc)</span>.",
+                            evidenceEn: "The management team required little <strong>deliberation</strong> before deciding to promote Ms. Yang.",
+                            evidenceVi: "Đội ngũ quản lý chỉ cần rất ít thời gian cân nhắc trước khi quyết định thăng chức cho cô Yang.",
                             wrongReasons: [
-                                "<strong>B. figure:</strong> danh từ số ít, không hòa hợp với động từ số nhiều <em>are</em>.",
-                                "<strong>C. figured:</strong> động từ quá khứ/phân từ, sai từ loại.",
-                                "<strong>D. figuring:</strong> V-ing, không phù hợp làm chủ ngữ số nhiều sau <em>The sales</em>."
+                                "<strong>B. deliberate:</strong> động từ hoặc tính từ, không đứng sau lượng từ <em>little</em> để làm tân ngữ.",
+                                "<strong>C. deliberated:</strong> động từ quá khứ/phân từ, sai từ loại.",
+                                "<strong>D. deliberately:</strong> trạng từ, sai từ loại."
                             ]
                         }
                     },
@@ -621,29 +621,29 @@
                     {
                         id: 'q110',
                         num: 110,
-                        text: "Anyone not ------- to inspect the equipment must contact Ms. Lin before the next safety session.",
-                        translation: "Bất kỳ ai không đủ trình độ chuyên môn để kiểm tra thiết bị phải liên hệ với cô Lin trước buổi tập huấn an toàn tiếp theo.",
+                        text: "The library director requests that staff obtain ------- in instructional technology to better support the library's educational programs.",
+                        translation: "Giám đốc thư viện yêu cầu nhân viên đạt được chứng nhận về công nghệ giảng dạy để hỗ trợ tốt hơn cho các chương trình giáo dục của thư viện.",
                         options: {
-                            A: "qualified",
-                            B: "qualify",
-                            C: "qualifying",
-                            D: "qualification"
+                            A: "certification",
+                            B: "certified",
+                            C: "certifiable",
+                            D: "certifier"
                         },
                         optionTranslations: {
-                            A: "đủ trình độ, đủ tiêu chuẩn (tính từ)",
-                            B: "đủ điều kiện (động từ nguyên thể)",
-                            C: "vòng loại / đạt tiêu chuẩn (V-ing / tính từ)",
-                            D: "bằng cấp, trình độ chuyên môn (danh từ)"
+                            A: "chứng nhận, bằng cấp chuyên môn (danh từ không đếm được)",
+                            B: "được chứng nhận (tính từ / phân từ)",
+                            C: "có thể chứng nhận (tính từ)",
+                            D: "người/đơn vị cấp chứng nhận (danh từ chỉ người)"
                         },
                         answer: "A",
                         explanation: {
-                            ruleHtml: "Rút gọn mệnh đề quan hệ (<em>Anyone [who is] not qualified to inspect...</em>) với cấu trúc cố định <em>be qualified to V</em> (đủ năng lực/trình độ để làm gì) → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">not qualified to inspect (không đủ trình độ để kiểm tra)</span>.",
-                            evidenceEn: "Anyone not <strong>qualified</strong> to inspect the equipment must contact Ms. Lin before the next safety session.",
-                            evidenceVi: "Bất kỳ ai không đủ trình độ chuyên môn để kiểm tra thiết bị phải liên hệ với cô Lin trước buổi tập huấn an toàn tiếp theo.",
+                            ruleHtml: "Sau ngoại động từ <em>obtain</em> (đạt được, lấy được) cần <strong>Danh từ</strong> làm tân ngữ. Xét ngữ cảnh nhân viên lấy chứng chỉ chuyên môn → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">obtain certification in (đạt được chứng nhận về)</span>.",
+                            evidenceEn: "The library director requests that staff obtain <strong>certification</strong> in instructional technology to better support the library's educational programs.",
+                            evidenceVi: "Giám đốc thư viện yêu cầu nhân viên đạt được chứng nhận về công nghệ giảng dạy để hỗ trợ tốt hơn cho các chương trình giáo dục của thư viện.",
                             wrongReasons: [
-                                "<strong>B. qualify:</strong> động từ nguyên thể, sai cấu trúc rút gọn mệnh đề quan hệ.",
-                                "<strong>C. qualifying:</strong> V-ing, không dùng thay cho tính từ <em>qualified</em> trong cấu trúc <em>be qualified to V</em>.",
-                                "<strong>D. qualification:</strong> danh từ, sai từ loại sau <em>Anyone not</em>."
+                                "<strong>B. certified:</strong> tính từ/phân từ, không làm tân ngữ cho động từ <em>obtain</em>.",
+                                "<strong>C. certifiable:</strong> tính từ, sai từ loại.",
+                                "<strong>D. certifier:</strong> danh từ đếm được số ít chỉ \"người cấp chứng nhận\", vừa thiếu mạo từ vừa sai nghĩa."
                             ]
                         }
                     }
@@ -652,12 +652,12 @@
             {
                 id: 'part5_set_2',
                 label: 'Bộ đề 2 (111–120)',
-                subtitle: 'Câu 111 – 120 · Chuyên đề Danh từ & Tính từ (B1)',
+                subtitle: 'Câu 111 – 120 · Chuyên đề Danh từ & Tính từ (B2)',
                 questions: [
                     {
                         id: 'q111',
                         num: 111,
-                        text: "A broad ------- of local cuisine will be useful to anyone working at the hotel's front desk.",
+                        text: "A broad ------- of local cuisine will be useful to anyone working at the restaurant's front desk.",
                         translation: "Hiểu biết sâu rộng về ẩm thực địa phương sẽ hữu ích cho bất kỳ ai làm việc tại quầy lễ tân của khách sạn.",
                         options: {
                             A: "know",
@@ -715,29 +715,29 @@
                     {
                         id: 'q113',
                         num: 113,
-                        text: "The ------- from our new supplier contains three samples for tomorrow's sales meeting.",
-                        translation: "Kiện hàng từ nhà cung cấp mới của chúng tôi chứa ba mẫu thử cho cuộc họp bán hàng ngày mai.",
+                        text: "When the contract is signed and received, it will become ------- immediately.",
+                        translation: "Khi hợp đồng được ký kết và tiếp nhận, nó sẽ có hiệu lực ngay lập tức.",
                         options: {
-                            A: "package",
-                            B: "invoice",
-                            C: "report",
-                            D: "contract"
+                            A: "effective",
+                            B: "effect",
+                            C: "effected",
+                            D: "effectively"
                         },
                         optionTranslations: {
-                            A: "kiện hàng, gói hàng",
-                            B: "hóa đơn",
-                            C: "báo cáo",
-                            D: "hợp đồng"
+                            A: "có hiệu lực, hiệu quả (tính từ)",
+                            B: "tác động, hiệu ứng (danh từ)",
+                            C: "đã thực hiện/gây ra (động từ quá khứ / phân từ)",
+                            D: "một cách hiệu quả (trạng từ)"
                         },
                         answer: "A",
                         explanation: {
-                            ruleHtml: "Xét động từ <em>contains three samples</em> (chứa đựng ba vật mẫu thử bên trong) → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">The package (kiện hàng/bưu kiện)</span>.",
-                            evidenceEn: "The <strong>package</strong> from our new supplier contains three samples for tomorrow's sales meeting.",
-                            evidenceVi: "Kiện hàng từ nhà cung cấp mới của chúng tôi chứa ba mẫu thử cho cuộc họp bán hàng ngày mai.",
+                            ruleHtml: "Sau động từ nối (linking verb) <em>become</em> cần <strong>Tính từ</strong> làm bổ ngữ cho chủ ngữ <em>it (the contract)</em> → cụm cố định trong hợp đồng: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">become effective immediately (có hiệu lực ngay lập tức)</span>.",
+                            evidenceEn: "When the contract is signed and received, it will become <strong>effective</strong> immediately.",
+                            evidenceVi: "Khi hợp đồng được ký kết và tiếp nhận, nó sẽ có hiệu lực ngay lập tức.",
                             wrongReasons: [
-                                "<strong>B. invoice:</strong> \"hóa đơn\", là giấy tờ nên không thể chứa các mẫu thử vật lý.",
-                                "<strong>C. report:</strong> \"báo cáo\", sai nghĩa.",
-                                "<strong>D. contract:</strong> \"hợp đồng\", không thể chứa ba mẫu thử."
+                                "<strong>B. effect:</strong> danh từ (<em>take effect / come into effect</em>), không đi trực tiếp sau <em>become</em>.",
+                                "<strong>C. effected:</strong> quá khứ phân từ của động từ <em>effect</em> (thực hiện), sai cấu trúc và nghĩa.",
+                                "<strong>D. effectively:</strong> trạng từ, không làm bổ ngữ cho chủ ngữ sau động từ nối <em>become</em>."
                             ]
                         }
                     },
@@ -802,116 +802,116 @@
                     {
                         id: 'q116',
                         num: 116,
-                        text: "Please respond to this ------- request first; the lecture begins in one hour.",
-                        translation: "Vui lòng phản hồi yêu cầu khẩn cấp này trước; bài thuyết trình sẽ bắt đầu trong một giờ nữa.",
+                        text: "The ------- of the fund-raiser was due to bad weather, so the event will be rescheduled for next weekend.",
+                        translation: "Việc hủy bỏ buổi gây quỹ là do thời tiết xấu, vì vậy sự kiện sẽ được dời lịch sang cuối tuần sau.",
                         options: {
-                            A: "previous",
-                            B: "urgent",
-                            C: "personal",
-                            D: "monthly"
+                            A: "cancellation",
+                            B: "cancel",
+                            C: "canceled",
+                            D: "canceler"
                         },
                         optionTranslations: {
-                            A: "trước đó",
-                            B: "khẩn cấp, gấp rút",
-                            C: "cá nhân",
-                            D: "hàng tháng"
+                            A: "sự hủy bỏ (danh từ)",
+                            B: "hủy bỏ (động từ nguyên thể)",
+                            C: "đã bị hủy (động từ quá khứ / phân từ)",
+                            D: "người/máy hủy (danh từ chỉ người/vật)"
                         },
-                        answer: "B",
+                        answer: "A",
                         explanation: {
-                            ruleHtml: "Xét ngữ cảnh gấp rút <em>respond to this ... first; the lecture begins in one hour</em> (phản hồi trước vì bài thuyết trình chỉ còn 1 tiếng nữa bắt đầu) → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">urgent request (yêu cầu khẩn cấp)</span>.",
-                            evidenceEn: "Please respond to this <strong>urgent</strong> request first; the lecture begins in one hour.",
-                            evidenceVi: "Vui lòng phản hồi yêu cầu khẩn cấp này trước; bài thuyết trình sẽ bắt đầu trong một giờ nữa.",
+                            ruleHtml: "Giữa mạo từ <em>The</em> và giới từ <em>of</em> cần <strong>Danh từ</strong> chỉ sự việc/hành động → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">The cancellation of the fund-raiser (việc hủy bỏ buổi gây quỹ)</span>.",
+                            evidenceEn: "The <strong>cancellation</strong> of the fund-raiser was due to bad weather, so the event will be rescheduled for next weekend.",
+                            evidenceVi: "Việc hủy bỏ buổi gây quỹ là do thời tiết xấu, vì vậy sự kiện sẽ được dời lịch sang cuối tuần sau.",
                             wrongReasons: [
-                                "<strong>A. previous:</strong> \"trước đó\", không liên quan đến lý do chỉ còn 1 giờ.",
-                                "<strong>C. personal:</strong> \"cá nhân\", không hợp ngữ cảnh ưu tiên công việc gấp.",
-                                "<strong>D. monthly:</strong> \"hàng tháng\", sai nghĩa."
+                                "<strong>B. cancel:</strong> động từ nguyên thể, sai từ loại giữa <em>The</em> và <em>of</em>.",
+                                "<strong>C. canceled:</strong> động từ/phân từ, thiếu danh từ chính làm chủ ngữ.",
+                                "<strong>D. canceler:</strong> danh từ chỉ người/thiết bị hủy, sai nghĩa với <em>was due to bad weather</em>."
                             ]
                         }
                     },
                     {
                         id: 'q117',
                         num: 117,
-                        text: "The two ------- names are at the bottom of the memo because they both wrote it.",
-                        translation: "Tên của hai thư ký nằm ở cuối bản ghi nhớ vì cả hai người đều cùng viết nó.",
+                        text: "Concert venues routinely record ------- to evaluate the success of their marketing campaigns.",
+                        translation: "Các địa điểm tổ chức hòa nhạc thường xuyên ghi nhận số lượng khán giả tham dự để đánh giá sự thành công của các chiến dịch tiếp thị.",
                         options: {
-                            A: "secretary's",
-                            B: "secretaries",
-                            C: "secretaries'",
-                            D: "secretary"
+                            A: "attendance",
+                            B: "attendant",
+                            C: "attended",
+                            D: "attending"
                         },
                         optionTranslations: {
-                            A: "của (một) thư ký (sở hữu cách số ít)",
-                            B: "các thư ký (danh từ số nhiều)",
-                            C: "của các thư ký (sở hữu cách số nhiều)",
-                            D: "thư ký (danh từ số ít)"
+                            A: "số lượng người tham dự, sự có mặt (danh từ không đếm được)",
+                            B: "nhân viên phục vụ, người tham dự (danh từ đếm được số ít chỉ người)",
+                            C: "đã tham dự (động từ quá khứ / phân từ)",
+                            D: "đang tham dự (V-ing)"
                         },
-                        answer: "C",
+                        answer: "A",
                         explanation: {
-                            ruleHtml: "Số từ <em>two</em> yêu cầu danh từ <strong>số nhiều</strong> (<em>secretaries</em>). Phía sau là danh từ <em>names</em> (tên thuộc về hai thư ký đó) nên cần <strong>Sở hữu cách số nhiều</strong> (thêm dấu nháy đơn <em>'</em> sau <em>s</em>): <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">The two secretaries' names (tên của hai thư ký)</span>.",
-                            evidenceEn: "The two <strong>secretaries'</strong> names are at the bottom of the memo because they both wrote it.",
-                            evidenceVi: "Tên của hai thư ký nằm ở cuối bản ghi nhớ vì cả hai người đều cùng viết nó.",
+                            ruleHtml: "Sau ngoại động từ <em>record</em> (ghi nhận, thống kê) cần <strong>Danh từ</strong> làm tân ngữ. Không có mạo từ trước chỗ trống và xét ngữ cảnh đo lường hiệu quả chiến dịch tiếp thị → chọn danh từ không đếm được: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">record attendance (ghi nhận lượng người tham dự)</span>.",
+                            evidenceEn: "Concert venues routinely record <strong>attendance</strong> to evaluate the success of their marketing campaigns.",
+                            evidenceVi: "Các địa điểm tổ chức hòa nhạc thường xuyên ghi nhận số lượng khán giả tham dự để đánh giá sự thành công của các chiến dịch tiếp thị.",
                             wrongReasons: [
-                                "<strong>A. secretary's:</strong> sở hữu cách số ít, sai sau số từ <em>two</em>.",
-                                "<strong>B. secretaries:</strong> thiếu dấu sở hữu cách trước danh từ <em>names</em>.",
-                                "<strong>D. secretary:</strong> danh từ số ít và thiếu sở hữu cách."
+                                "<strong>B. attendant:</strong> danh từ đếm được số ít chỉ \"nhân viên phục vụ\", vừa thiếu mạo từ vừa sai nghĩa.",
+                                "<strong>C. attended:</strong> động từ quá khứ/phân từ, sai từ loại sau <em>record</em>.",
+                                "<strong>D. attending:</strong> V-ing, không dùng thay cho danh từ <em>attendance</em> trong ngữ cảnh ghi nhận số liệu."
                             ]
                         }
                     },
                     {
                         id: 'q118',
                         num: 118,
-                        text: "The duplication of an entry in the database was entirely -------, according to the technician who recorded it.",
-                        translation: "Việc trùng lặp một mục nhập trong cơ sở dữ liệu hoàn toàn là do vô tình, theo lời kỹ thuật viên đã ghi nhận nó.",
+                        text: "Newport Hills Property Developers are hiring ------- contractors to build a state-of-the-art water filtration system.",
+                        translation: "Newport Hills Property Developers đang tuyển dụng các nhà thầu đủ trình độ chuyên môn để xây dựng một hệ thống lọc nước tối tân.",
                         options: {
-                            A: "accidental",
-                            B: "accidentally",
-                            C: "accident",
-                            D: "accidents"
+                            A: "qualified",
+                            B: "qualification",
+                            C: "qualify",
+                            D: "qualifies"
                         },
                         optionTranslations: {
-                            A: "tình cờ, vô tình (tính từ)",
-                            B: "một cách vô tình (trạng từ)",
-                            C: "tai nạn, sự cố (danh từ số ít)",
-                            D: "các tai nạn (danh từ số nhiều)"
+                            A: "đủ trình độ, đủ tiêu chuẩn (tính từ)",
+                            B: "bằng cấp, trình độ chuyên môn (danh từ)",
+                            C: "đủ điều kiện (động từ nguyên thể)",
+                            D: "đủ điều kiện (động từ chia ngôi thứ 3 số ít)"
                         },
                         answer: "A",
                         explanation: {
-                            ruleHtml: "Sau động từ to be <em>was</em> và trạng từ chỉ mức độ <em>entirely</em> (hoàn toàn) cần <strong>Tính từ</strong> làm bổ ngữ cho chủ ngữ <em>The duplication</em> → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">was entirely accidental (hoàn toàn vô tình)</span>.",
-                            evidenceEn: "The duplication of an entry in the database was entirely <strong>accidental</strong>, according to the technician who recorded it.",
-                            evidenceVi: "Việc trùng lặp một mục nhập trong cơ sở dữ liệu hoàn toàn là do vô tình, theo lời kỹ thuật viên đã ghi nhận nó.",
+                            ruleHtml: "Trước danh từ chỉ người <em>contractors</em> (các nhà thầu) cần <strong>Tính từ</strong> bổ nghĩa → cụm từ cố định trong tuyển dụng: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">qualified contractors (các nhà thầu đủ năng lực/trình độ)</span>.",
+                            evidenceEn: "Newport Hills Property Developers are hiring <strong>qualified</strong> contractors to build a state-of-the-art water filtration system.",
+                            evidenceVi: "Newport Hills Property Developers đang tuyển dụng các nhà thầu đủ trình độ chuyên môn để xây dựng một hệ thống lọc nước tối tân.",
                             wrongReasons: [
-                                "<strong>B. accidentally:</strong> trạng từ, không dùng làm bổ ngữ sau <em>was entirely</em>.",
-                                "<strong>C. accident:</strong> danh từ đếm được số ít, không đứng sau trạng từ <em>entirely</em> mà không có mạo từ.",
-                                "<strong>D. accidents:</strong> danh từ số nhiều, sai cấu trúc và nghĩa."
+                                "<strong>B. qualification:</strong> danh từ, không dùng làm tính từ bổ nghĩa cho <em>contractors</em>.",
+                                "<strong>C. qualify:</strong> động từ nguyên thể, sai từ loại.",
+                                "<strong>D. qualifies:</strong> động từ chia số ít, sai từ loại."
                             ]
                         }
                     },
                     {
                         id: 'q119',
                         num: 119,
-                        text: "There will be a ten-minute ------- for coffee between the two lectures.",
-                        translation: "Sẽ có một giờ nghỉ giải lao mười phút để uống cà phê giữa hai bài thuyết trình.",
+                        text: "For questions ------- to the use of personal time off, please contact Ms. Matz in the human resources department.",
+                        translation: "Đối với các câu hỏi liên quan đến việc sử dụng ngày nghỉ cá nhân, vui lòng liên hệ với cô Matz tại phòng nhân sự.",
                         options: {
-                            A: "session",
-                            B: "meeting",
-                            C: "seminar",
-                            D: "break"
+                            A: "relate",
+                            B: "related",
+                            C: "relation",
+                            D: "relates"
                         },
                         optionTranslations: {
-                            A: "phiên họp, buổi học",
-                            B: "cuộc họp",
-                            C: "hội thảo chuyên đề",
-                            D: "giờ nghỉ giải lao"
+                            A: "liên quan, kể lại (động từ nguyên thể)",
+                            B: "liên quan đến (tính từ / quá khứ phân từ)",
+                            C: "mối quan hệ (danh từ)",
+                            D: "liên quan (động từ chia ngôi thứ 3 số ít)"
                         },
-                        answer: "D",
+                        answer: "B",
                         explanation: {
-                            ruleHtml: "Xét ngữ cảnh <em>a ten-minute ------- for coffee between the two lectures</em> (10 phút uống cà phê xen giữa hai bài giảng) → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">a ten-minute break for coffee (giờ nghỉ uống cà phê 10 phút)</span>.",
-                            evidenceEn: "There will be a ten-minute <strong>break</strong> for coffee between the two lectures.",
-                            evidenceVi: "Sẽ có một giờ nghỉ giải lao mười phút để uống cà phê giữa hai bài thuyết trình.",
+                            ruleHtml: "Rút gọn mệnh đề quan hệ sau danh từ <em>questions</em> (<em>questions [that are] related to...</em>) đi với giới từ <em>to</em> → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">questions related to (các câu hỏi liên quan đến)</span>.",
+                            evidenceEn: "For questions <strong>related</strong> to the use of personal time off, please contact Ms. Matz in the human resources department.",
+                            evidenceVi: "Đối với các câu hỏi liên quan đến việc sử dụng ngày nghỉ cá nhân, vui lòng liên hệ với cô Matz tại phòng nhân sự.",
                             wrongReasons: [
-                                "<strong>A. session:</strong> \"phiên làm việc/học\", không dùng cho quãng nghỉ uống cà phê.",
-                                "<strong>B. meeting:</strong> \"cuộc họp\", sai nghĩa.",
-                                "<strong>C. seminar:</strong> \"hội thảo\", sai nghĩa."
+                                "<strong>A. relate:</strong> động từ nguyên thể, sai cấu trúc rút gọn mệnh đề quan hệ.",
+                                "<strong>C. relation:</strong> danh từ, sai từ loại sau danh từ <em>questions</em>.",
+                                "<strong>D. relates:</strong> động từ chia số ít, sai ngữ pháp (không có đại từ quan hệ và không hòa hợp với <em>questions</em>)."
                             ]
                         }
                     },
@@ -949,92 +949,92 @@
             {
                 id: 'part5_set_3',
                 label: 'Bộ đề 3 (121–130)',
-                subtitle: 'Câu 121 – 130 · Chuyên đề Danh từ & Tính từ (B1)',
+                subtitle: 'Câu 121 – 130 · Chuyên đề Danh từ & Tính từ (B2)',
                 questions: [
                     {
                         id: 'q121',
                         num: 121,
-                        text: "In previous economic -------, the council gave grants to local firms with serious financial problems.",
-                        translation: "Trong các cuộc khủng hoảng kinh tế trước đây, hội đồng đã cấp các khoản trợ cấp cho các công ty địa phương gặp vấn đề tài chính nghiêm trọng.",
+                        text: "Mapsoar Airways redesigned its seats to make it much ------- to recline them.",
+                        translation: "Hãng hàng không Mapsoar Airways đã thiết kế lại ghế ngồi để giúp việc ngả ghế trở nên dễ dàng hơn nhiều.",
                         options: {
-                            A: "crises",
-                            B: "crisis",
-                            C: "crisis's",
-                            D: "crises'"
+                            A: "easy",
+                            B: "easily",
+                            C: "easier",
+                            D: "ease"
                         },
                         optionTranslations: {
-                            A: "các cuộc khủng hoảng (danh từ số nhiều bất quy tắc)",
-                            B: "cuộc khủng hoảng (danh từ số ít)",
-                            C: "của cuộc khủng hoảng (sở hữu cách số ít)",
-                            D: "của các cuộc khủng hoảng (sở hữu cách số nhiều)"
+                            A: "dễ dàng (tính từ nguyên thể)",
+                            B: "một cách dễ dàng (trạng từ)",
+                            C: "dễ dàng hơn (tính từ so sánh hơn)",
+                            D: "sự dễ dàng / làm dịu đi (danh từ / động từ)"
                         },
-                        answer: "A",
+                        answer: "C",
                         explanation: {
-                            ruleHtml: "Cụm giới từ <em>In previous economic -------</em> không có mạo từ (<em>a/an/the</em>) đứng trước nên cần <strong>Danh từ đếm được số nhiều</strong>. Dạng số nhiều bất quy tắc của <em>crisis</em> là <em>crises</em> → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">previous economic crises (các cuộc khủng hoảng kinh tế trước đây)</span>.",
-                            evidenceEn: "In previous economic <strong>crises</strong>, the council gave grants to local firms with serious financial problems.",
-                            evidenceVi: "Trong các cuộc khủng hoảng kinh tế trước đây, hội đồng đã cấp các khoản trợ cấp cho các công ty địa phương gặp vấn đề tài chính nghiêm trọng.",
+                            ruleHtml: "Cấu trúc <em>make + it + Tính từ + to V</em> kết hợp với từ nhấn mạnh so sánh hơn <em>much</em> → cần <strong>Tính từ so sánh hơn</strong>: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">make it much easier to recline (giúp việc ngả ghế dễ dàng hơn nhiều)</span>.",
+                            evidenceEn: "Mapsoar Airways redesigned its seats to make it much <strong>easier</strong> to recline them.",
+                            evidenceVi: "Hãng hàng không Mapsoar Airways đã thiết kế lại ghế ngồi để giúp việc ngả ghế trở nên dễ dàng hơn nhiều.",
                             wrongReasons: [
-                                "<strong>B. crisis:</strong> danh từ đếm được số ít, không thể đứng một mình sau <em>In previous economic</em> mà thiếu mạo từ.",
-                                "<strong>C. crisis's:</strong> dạng sở hữu cách, sai vì ngay sau chỗ trống là dấu phẩy (không có danh từ sở hữu).",
-                                "<strong>D. crises':</strong> dạng sở hữu cách số nhiều, sai ngữ pháp trước dấu phẩy."
+                                "<strong>A. easy:</strong> tính từ nguyên thể, không đứng sau từ nhấn mạnh so sánh hơn <em>much</em>.",
+                                "<strong>B. easily:</strong> trạng từ, sai cấu trúc <em>make it + Adj + to V</em>.",
+                                "<strong>D. ease:</strong> danh từ/động từ, sai từ loại."
                             ]
                         }
                     },
                     {
                         id: 'q122',
                         num: 122,
-                        text: "Of the two programs, the one that records sales automatically is the -------, according to the accounting department.",
-                        translation: "Trong hai chương trình, chương trình tự động ghi nhận doanh số là hiệu quả hơn, theo phòng kế toán.",
+                        text: "A ------- copy of the rental agreement for the apartment has been delivered to the main office.",
+                        translation: "Một bản sao đã được ký của hợp đồng thuê căn hộ đã được chuyển đến văn phòng chính.",
                         options: {
-                            A: "efficiency",
-                            B: "efficiently",
-                            C: "more efficiently",
-                            D: "more efficient"
+                            A: "signature",
+                            B: "sign",
+                            C: "signs",
+                            D: "signed"
                         },
                         optionTranslations: {
-                            A: "hiệu suất, tính hiệu quả (danh từ)",
-                            B: "một cách hiệu quả (trạng từ)",
-                            C: "hiệu quả hơn (trạng từ so sánh hơn)",
-                            D: "hiệu quả hơn (tính từ so sánh hơn)"
+                            A: "chữ ký (danh từ)",
+                            B: "biển báo / ký tên (danh từ / động từ nguyên thể)",
+                            C: "các biển báo / ký tên (danh từ số nhiều / động từ số ít)",
+                            D: "đã được ký (quá khứ phân từ / tính từ bị động)"
                         },
                         answer: "D",
                         explanation: {
-                            ruleHtml: "Cấu trúc so sánh giữa <strong>hai</strong> đối tượng: <em>Of the two + N, ... is the + Tính từ so sánh hơn</em> → sau động từ to be <em>is the</em> cần <strong>Tính từ so sánh hơn</strong>: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">is the more efficient (là chương trình hiệu quả hơn)</span>.",
-                            evidenceEn: "Of the two programs, the one that records sales automatically is the <strong>more efficient</strong>, according to the accounting department.",
-                            evidenceVi: "Trong hai chương trình, chương trình tự động ghi nhận doanh số là hiệu quả hơn, theo phòng kế toán.",
+                            ruleHtml: "Giữa mạo từ <em>A</em> và danh từ <em>copy</em> (bản sao) cần <strong>Tính từ</strong> bổ nghĩa mang nghĩa bị động (\"đã được ký kết\") → chọn quá khứ phân từ: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">A signed copy (một bản sao đã ký)</span>.",
+                            evidenceEn: "A <strong>signed</strong> copy of the rental agreement for the apartment has been delivered to the main office.",
+                            evidenceVi: "Một bản sao đã được ký của hợp đồng thuê căn hộ đã được chuyển đến văn phòng chính.",
                             wrongReasons: [
-                                "<strong>A. efficiency:</strong> danh từ, không dùng để so sánh giữa hai chương trình.",
-                                "<strong>B. efficiently:</strong> trạng từ, không dùng sau động từ to be <em>is the</em>.",
-                                "<strong>C. more efficiently:</strong> trạng từ so sánh hơn, không làm bổ ngữ cho danh từ/đại từ <em>the one</em> sau động từ to be."
+                                "<strong>A. signature:</strong> danh từ (chữ ký), không dùng làm tính từ bổ nghĩa cho <em>copy</em> trong cụm này.",
+                                "<strong>B. sign:</strong> danh từ/động từ nguyên thể, sai từ loại.",
+                                "<strong>C. signs:</strong> danh từ số nhiều/động từ chia số ít, sai ngữ pháp sau mạo từ <em>A</em>."
                             ]
                         }
                     },
                     {
                         id: 'q123',
                         num: 123,
-                        text: "According to a new company -------, personnel may not use their work computers for personal orders.",
-                        translation: "Theo chính sách mới của công ty, nhân viên không được phép sử dụng máy tính công việc cho các đơn đặt hàng cá nhân.",
+                        text: "In the ------- future, a hardware store will open on the corner of Oak Boulevard and Primrose Avenue.",
+                        translation: "Trong tương lai gần, một cửa hàng dụng cụ kim khí sẽ khai trương tại góc đại lộ Oak và đại lộ Primrose.",
                         options: {
-                            A: "project",
-                            B: "policy",
-                            C: "database",
-                            D: "budget"
+                            A: "nears",
+                            B: "nearly",
+                            C: "nearness",
+                            D: "near"
                         },
                         optionTranslations: {
-                            A: "dự án",
-                            B: "chính sách, quy định",
-                            C: "cơ sở dữ liệu",
-                            D: "ngân sách"
+                            A: "tiến gần đến (động từ chia ngôi thứ 3 số ít)",
+                            B: "gần như, suýt nữa (trạng từ)",
+                            C: "sự gần gũi, khoảng cách gần (danh từ)",
+                            D: "gần (tính từ)"
                         },
-                        answer: "B",
+                        answer: "D",
                         explanation: {
-                            ruleHtml: "Xét ngữ cảnh đưa ra quy định cấm nhân viên dùng máy tính cơ quan cho việc riêng (<em>personnel may not use...</em>) → cụm từ cố định: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">company policy (chính sách công ty)</span>.",
-                            evidenceEn: "According to a new company <strong>policy</strong>, personnel may not use their work computers for personal orders.",
-                            evidenceVi: "Theo chính sách mới của công ty, nhân viên không được phép sử dụng máy tính công việc cho các đơn đặt hàng cá nhân.",
+                            ruleHtml: "Giữa mạo từ <em>the</em> và danh từ <em>future</em> cần <strong>Tính từ</strong> bổ nghĩa → thành ngữ chỉ thời gian cố định: <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">In the near future (trong tương lai gần)</span>.",
+                            evidenceEn: "In the <strong>near</strong> future, a hardware store will open on the corner of Oak Boulevard and Primrose Avenue.",
+                            evidenceVi: "Trong tương lai gần, một cửa hàng dụng cụ kim khí sẽ khai trương tại góc đại lộ Oak và đại lộ Primrose.",
                             wrongReasons: [
-                                "<strong>A. project:</strong> \"dự án\", không phải văn bản ban hành quy định cấm.",
-                                "<strong>C. database:</strong> \"cơ sở dữ liệu\", sai nghĩa.",
-                                "<strong>D. budget:</strong> \"ngân sách\", sai nghĩa."
+                                "<strong>A. nears:</strong> động từ chia số ít, sai từ loại giữa <em>the</em> và <em>future</em>.",
+                                "<strong>B. nearly:</strong> trạng từ (gần như), không bổ nghĩa cho danh từ <em>future</em>.",
+                                "<strong>C. nearness:</strong> danh từ, không dùng trước danh từ <em>future</em>."
                             ]
                         }
                     },
@@ -1157,29 +1157,29 @@
                     {
                         id: 'q128',
                         num: 128,
-                        text: "Please move the ------- about parking to the top of the brochure, but keep its three sentences together.",
-                        translation: "Vui lòng di chuyển đoạn văn về bãi đậu xe lên đầu tờ gấp giới thiệu, nhưng giữ nguyên ba câu của nó đi liền với nhau.",
+                        text: "Highbrook Hotel staff are trained to provide each guest with an exceptional -------.",
+                        translation: "Nhân viên khách sạn Highbrook được đào tạo để mang đến cho mỗi vị khách một trải nghiệm đặc biệt xuất sắc.",
                         options: {
-                            A: "figure",
-                            B: "sample",
-                            C: "price list",
-                            D: "paragraph"
+                            A: "experiencing",
+                            B: "is experienced",
+                            C: "experience",
+                            D: "to experience"
                         },
                         optionTranslations: {
-                            A: "con số, hình vẽ",
-                            B: "mẫu thử",
-                            C: "bảng giá",
-                            D: "đoạn văn"
+                            A: "đang trải nghiệm (V-ing)",
+                            B: "được trải nghiệm / có kinh nghiệm (động từ chia thì)",
+                            C: "trải nghiệm (danh từ đếm được số ít)",
+                            D: "để trải nghiệm (to V)"
                         },
-                        answer: "D",
+                        answer: "C",
                         explanation: {
-                            ruleHtml: "Xét manh mối <em>keep its three sentences together</em> (giữ ba câu của nó liền nhau) và ngữ cảnh biên tập tờ gấp <em>brochure</em> → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">the paragraph (đoạn văn)</span>.",
-                            evidenceEn: "Please move the <strong>paragraph</strong> about parking to the top of the brochure, but keep its three sentences together.",
-                            evidenceVi: "Vui lòng di chuyển đoạn văn về bãi đậu xe lên đầu tờ gấp giới thiệu, nhưng giữ nguyên ba câu của nó đi liền với nhau.",
+                            ruleHtml: "Sau mạo từ <em>an</em> và tính từ <em>exceptional</em> (xuất sắc, đặc biệt) ở cuối cụm giới từ <em>with an exceptional -------</em> cần <strong>Danh từ đếm được số ít</strong> → chọn <span class=\"bg-[#fce7f3] px-1.5 py-0.5 rounded font-medium text-gray-900\">an exceptional experience (một trải nghiệm xuất sắc)</span>.",
+                            evidenceEn: "Highbrook Hotel staff are trained to provide each guest with an exceptional <strong>experience</strong>.",
+                            evidenceVi: "Nhân viên khách sạn Highbrook được đào tạo để mang đến cho mỗi vị khách một trải nghiệm đặc biệt xuất sắc.",
                             wrongReasons: [
-                                "<strong>A. figure:</strong> \"số liệu/hình minh họa\", không bao gồm <em>three sentences</em>.",
-                                "<strong>B. sample:</strong> \"mẫu thử\", sai nghĩa.",
-                                "<strong>C. price list:</strong> \"bảng giá\", không phải một khối gồm ba câu văn về bãi đậu xe."
+                                "<strong>A. experiencing:</strong> V-ing, không đi sau <em>an exceptional</em>.",
+                                "<strong>B. is experienced:</strong> cụm động từ chia thì, sai hoàn toàn về cấu trúc sau tính từ.",
+                                "<strong>D. to experience:</strong> động từ nguyên thể có <em>to</em>, sai từ loại."
                             ]
                         }
                     },
@@ -1254,7 +1254,7 @@
                         <div class="mb-4 border-b border-gray-200 pb-2.5">
                             <div class="flex items-center text-slate-500 font-bold text-[14px] tracking-wide uppercase">
                                 <div class="w-[4px] h-[16px] bg-[#c2410c] mr-2.5 rounded-full"></div>
-                                HƯỚNG DẪN LÀM BÀI · NOUN &amp; ADJECTIVE (B1)
+                                HƯỚNG DẪN LÀM BÀI · NOUN &amp; ADJECTIVE (B2)
                             </div>
                         </div>
 
@@ -1433,8 +1433,8 @@
         }
 
         // --- LẮNG NGHE SỰ KIỆN CHỌN ĐÁP ÁN & GHI CHÚ ---
-        const NOTES_STORAGE_KEY = 'toeic_part5_noun_adj_b1_notes_v2';
-        const SUBMISSION_STORAGE_KEY = 'toeic_part5_noun_adj_b1_submission_v2';
+        const NOTES_STORAGE_KEY = 'toeic_part5_noun_adj_b2_notes_v3';
+        const SUBMISSION_STORAGE_KEY = 'toeic_part5_noun_adj_b2_submission_v3';
 
         // --- ĐỒNG HỒ ĐẾM LÙI 30 PHÚT ---
         const INITIAL_TIMER_SECONDS = 30 * 60; // 30 phút = 1800 giây
